@@ -18,6 +18,10 @@ the [Crystal Knows](https://www.crystalknows.com) MCP server.
   type. Pairs with `premeeting`: prep before the call, debrief against that plan
   after.
 
+> **Crystal Assessments:** this marketplace also has a `crystal-assessments`
+> plugin for Crystal Assessments workflows (invitation updates and reminders).
+> See [plugins/crystal-assessments](plugins/crystal-assessments/README.md).
+
 ## Install
 
 The plugin is distributed through its own marketplace (this repo).
@@ -88,13 +92,15 @@ against that plan and goal.
 crystal-knows-plugin/
 ├── .claude-plugin/
 │   ├── plugin.json          # plugin manifest
-│   └── marketplace.json     # single-plugin marketplace catalog
+│   └── marketplace.json     # marketplace catalog (both plugins)
 ├── .mcp.json                # Crystal remote MCP server (http + OAuth2)
-├── skills/
-│   ├── premeeting/
-│   │   └── SKILL.md
-│   └── transcript-analysis/
-│       └── SKILL.md
+├── skills/                  # crystal-knows skills
+│   └── <skill>/SKILL.md
+├── plugins/
+│   └── crystal-assessments/ # second plugin in this marketplace
+│       ├── .claude-plugin/plugin.json
+│       ├── .mcp.json        # Crystal Assessments MCP server (http + OAuth)
+│       └── skills/invitation-updates/SKILL.md
 └── README.md
 ```
 

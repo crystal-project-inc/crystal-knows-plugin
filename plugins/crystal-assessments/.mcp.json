@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "crystal-assessments": {
+      "type": "http",
+      "url": "https://assessments.crystalknows.com/api/mcp"
+    }
+  }
+}

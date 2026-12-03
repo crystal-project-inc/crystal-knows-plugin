@@ -1,7 +1,7 @@
 {
   "name": "crystal-knows-marketplace",
   "displayName": "Crystal Knows",
-  "description": "Crystal Knows plugins for Claude Code — DISC personality intelligence for calls, emails, and meetings.",
+  "description": "Crystal Knows plugins for Claude Code: DISC personality intelligence for calls, emails and meetings, and Crystal Assessments workflows.",
   "owner": {
     "name": "Crystal Knows",
     "email": "support@crystalknows.com"
@@ -21,6 +21,20 @@
         "meetings",
         "premeeting",
         "transcript"
+      ]
+    },
+    {
+      "name": "crystal-assessments",
+      "displayName": "Crystal Assessments",
+      "source": "./plugins/crystal-assessments",
+      "description": "Check who still owes assessments across your Crystal Assessments guides and programs, and send reminders, through the Assessments MCP server.",
+      "category": "productivity",
+      "keywords": [
+        "crystal",
+        "assessments",
+        "disc",
+        "coaching",
+        "invitations"
       ]
     }
   ]

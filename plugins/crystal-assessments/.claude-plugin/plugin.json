@@ -1,0 +1,23 @@
+{
+  "name": "crystal-assessments",
+  "displayName": "Crystal Assessments",
+  "version": "0.1.0",
+  "description": "Run common Crystal Assessments workflows from Claude: check who still owes assessments across your guides and programs, and send reminders.",
+  "author": {
+    "name": "Crystal Knows",
+    "url": "https://www.crystalknows.com"
+  },
+  "homepage": "https://assessments.crystalknows.com",
+  "repository": "https://github.com/crystal-project-inc/crystal-knows-plugin",
+  "license": "Apache-2.0",
+  "keywords": [
+    "crystal",
+    "assessments",
+    "disc",
+    "coaching",
+    "invitations",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}
