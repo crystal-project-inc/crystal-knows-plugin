@@ -74,7 +74,8 @@ The skill:
    can't tell.
 4. Creates the guide as a private draft. That's free and emails no one.
 5. Checks who still needs to take the assessments the guide uses, and offers to
-   invite them, generate now with the results that are in, or wait.
+   invite them, generate now without them (people with no DISC result are left
+   out), or wait.
 6. Generates the guide when you confirm (one guide credit) and gives you its link.
 
 It asks before anything that uses a credit or sends an email.
