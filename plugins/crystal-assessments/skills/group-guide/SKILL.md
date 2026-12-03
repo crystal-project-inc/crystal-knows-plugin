@@ -107,8 +107,10 @@ needed assessment is `completed`, `invited` or `not_invited`.
 - **Everyone complete:** go to step 7.
 - **Someone missing results:**
   - For a **playbook** (Group Dynamics, Onboarding, Conflict, Relationship,
-    Meeting), the guide can be generated now, but people without results are
-    written about with much less to go on.
+    Meeting), people without a DISC result are **left out of the guide**, and
+    it needs at least 2 people with DISC to be written at all (a Relationship
+    playbook needs both). With fewer than 2, generation fails: the guide ends
+    in `error` and the credit is refunded, so don't offer generating now.
   - For a **report type** (one with required assessments in
     `list_guide_types`, e.g. Big Five Group Dynamics), generation is refused
     until the required results exist. It refuses before spending a credit.
@@ -117,10 +119,11 @@ needed assessment is `completed`, `invited` or `not_invited`.
 
   > Cara hasn't taken DISC yet. Do you want to:
   > 1. Invite Cara now and generate once she's done (I'll leave the guide as a draft)
-  > 2. Generate now with the results that are in (uses 1 guide credit)
+  > 2. Generate now without Cara: she'd be left out of the guide (uses 1 guide credit)
   > 3. Leave it as a draft for now
 
-  Don't offer option 2 for a report type. For option 1, call `send_invite`
+  Only offer option 2 for a playbook with at least 2 people who have DISC
+  results, and name who would be left out. Never offer it for a report type. For option 1, call `send_invite`
   with the person's `profileId` and the guide's `guideId`, once per person,
   after the user confirms who.
 
@@ -144,6 +147,12 @@ say it will be ready shortly. If they want to wait, check `get_guide` until its
 If generation is refused, relay the reason the tool returned (e.g. too few
 people, a missing role, results still missing, no credits left) and what would
 fix it.
+
+If `get_guide` later shows `status: error`, generation failed after it started
+and the credit was refunded. The usual cause is fewer than 2 people with DISC
+results; check with `get_guide_invite_status`, tell the user who is missing
+DISC, and offer to invite them. The guide can be generated again once they've
+finished.
 
 ### 8. Wrap up
 
