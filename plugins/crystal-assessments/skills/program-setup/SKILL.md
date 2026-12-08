@@ -90,7 +90,9 @@ One-on-ones") and the people. Show the user:
   the manager and a Group Dynamics guide for the whole team;
 - the credits it would use (`credits.guides`, `credits.participants`) against
   their balance. Quote these numbers as they are: they can be lower than the
-  number of guides, since not every guide in a program is charged;
+  number of guides, because a program reuses a matching guide that already
+  exists (e.g. a Relationship Playbook for the same two people) instead of
+  charging for a new one;
 - any `warnings`, `errors` or `notEnoughCredits`, in plain words.
 
 If there are `errors`, explain what to change (usually a role with too few or
