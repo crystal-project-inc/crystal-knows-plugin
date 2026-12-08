@@ -14,6 +14,10 @@ from Claude, through the Crystal Assessments MCP server.
 - **`group-guide` skill**: builds a guide for a group from a short description:
   picks the guide type, finds or adds each person, assigns roles, checks who
   still needs to take their assessments, and generates it.
+- **`program-setup` skill**: sets up a program (Team Workshop, One-on-ones,
+  Hiring interviews, Onboarding) from a short description: previews its guides
+  and credits for free, then builds it. Also shows the Crystal Timeline and
+  moves its start date when asked.
 
 ## Install
 
@@ -79,3 +83,29 @@ The skill:
 6. Generates the guide when you confirm (one guide credit) and gives you its link.
 
 It asks before anything that uses a credit or sends an email.
+
+## Using program-setup
+
+Describe the program, e.g. *"set up one-on-ones for me and my four reports"* or
+*"onboard Priya onto the platform team"*, or run:
+
+```
+/crystal-assessments:program-setup
+```
+
+The skill:
+
+1. Picks the template (Team Workshop, One-on-ones, Hiring interviews, Onboarding)
+   and lets you change it.
+2. Finds each person on your roster, offers to add anyone missing (one people
+   credit each), and puts them in the template's roles.
+3. Previews the program for free: the guides it would create, which are ready
+   now and which wait on someone's results, and the credits it would use
+   against your balance.
+4. Offers to invite people who are missing results.
+5. Builds the program when you confirm (guide credits; no email) and summarizes
+   where each guide stands.
+
+Programs and the Crystal Timeline need a Pro or Max plan. Ask about the timeline
+to see where it stands or move its launch date; the skill runs a timeline step
+(which can email your whole team) only after you confirm exactly what it does.
