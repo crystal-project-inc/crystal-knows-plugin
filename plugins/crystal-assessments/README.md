@@ -11,6 +11,9 @@ from Claude, through the Crystal Assessments MCP server.
 - **`invitation-updates` skill**: reports who has and hasn't completed their
   assessments across your guides and programs, then offers to send reminders to
   the people you pick.
+- **`group-guide` skill**: builds a guide for a group from a short description:
+  picks the guide type, finds or adds each person, assigns roles, checks who
+  still needs to take their assessments, and generates it.
 
 ## Install
 
@@ -51,3 +54,28 @@ The skill:
 5. Sends one email per confirmed person and reports what was sent or skipped.
 
 Nothing is emailed until you confirm who gets a reminder.
+
+## Using group-guide
+
+Describe the group, e.g. *"make a guide for my product team: Ana, who I lead,
+plus Ben and Cara, who keep clashing"*, or run:
+
+```
+/crystal-assessments:group-guide
+```
+
+The skill:
+
+1. Picks the guide type from your description (Group Dynamics, Onboarding,
+   Conflict, Relationship, Meeting, Big Five Group Dynamics) and lets you change it.
+2. Finds each person on your roster by name or email, asks when there's more
+   than one match, and offers to add anyone missing (one people credit each).
+3. Assigns roles (Leader, New Team Member, Mediator, …) and asks about any it
+   can't tell.
+4. Creates the guide as a private draft. That's free and emails no one.
+5. Checks who still needs to take the assessments the guide uses, and offers to
+   invite them, generate now without them (people with no DISC result are left
+   out), or wait.
+6. Generates the guide when you confirm (one guide credit) and gives you its link.
+
+It asks before anything that uses a credit or sends an email.
